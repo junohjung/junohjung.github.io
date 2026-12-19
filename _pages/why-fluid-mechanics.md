@@ -2,7 +2,7 @@
 layout: single
 permalink: /why-fluid-mechanics/
 title: "Why fluid mechanics?"
-excerpt: "Junoh Jung reflects on what drew him to fluid mechanics, the teachers who shaped his work, and what he hopes to pass on to his students."
+excerpt: "Junoh Jung reflects on what drew him to fluid mechanics, the teachers who shaped his work, and what he hopes to pass on to the people he advises."
 ---
 
 <div class="why-fluid-mechanics" markdown="1">
@@ -46,7 +46,7 @@ When I traced the academic lines of my two advisors, [Aaron Towne](https://atown
 
 The arrows trace thesis supervision, teaching, research assistantships and [correspondence](https://mathshistory.st-andrews.ac.uk/Biographies/Lagrange/). The right panel shows the succession of [AIA directors](https://www3.aia.rwth-aachen.de/en/der-lehrstuhl/emeriti/).
 
-Tracing my academic roots has made me think about what I have learned from my teachers and what I hope to pass on to my students. I want to study the foundations of fluid mechanics deeply enough to see where even our best models fall short. Together with my students, I hope to advance our understanding of fluid motion and use what we learn to improve people’s lives.
+Tracing my academic roots has made me think about what I have learned from my teachers and what I hope to pass on to the people I advise. I want to study the foundations of fluid mechanics deeply enough to see where even our best models fall short. I hope that together we can advance our understanding of fluid motion and use what we learn to improve people’s lives.
 
 <p class="project-links"><a href="{{ '/files/Why-Fluid-Mechanics-v4.pdf' | relative_url }}">Read the essay and genealogy (PDF)</a> <a href="{{ '/' | relative_url }}">Back to About</a></p>
 
