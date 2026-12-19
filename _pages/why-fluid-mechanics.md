@@ -35,7 +35,7 @@ At Argonne National Laboratory, I have expanded my research into scientific mach
 
 <h2 id="academic-genealogy">My academic genealogy</h2>
 
-When I traced the academic lines of my two advisors, [Aaron Towne](https://atowne.com/people/) at Michigan and [Wolfgang Schröder](https://www3.aia.rwth-aachen.de/en/der-lehrstuhl/emeriti/wolfgang-schroeder/) at RWTH Aachen, I found that they meet at Felix Klein. In Erlangen, Klein advised Ferdinand von Lindemann. In Leipzig, he and Heinrich Bruns supervised [August Föppl’s doctoral work](https://www.mathgenealogy.org/id.php?id=71565).
+When I traced the academic lineages of my two advisors, [Aaron Towne](https://atowne.com/people/) at Michigan and [Wolfgang Schröder](https://www3.aia.rwth-aachen.de/en/der-lehrstuhl/emeriti/wolfgang-schroeder/) at RWTH Aachen, I found that they converge at Felix Klein. From there, one branch leads back to the mathematician Carl Friedrich Gauss and another to the Bernoulli family, whose work helped lay the foundations of fluid mechanics.
 
 <figure class="research-figure">
   <a href="{{ '/images/fluid-mechanics-genealogy-v4.svg' | relative_url }}">
