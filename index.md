@@ -2,11 +2,11 @@
 layout: single
 permalink: /
 title: "Junoh Jung"
-excerpt: "Junoh Jung is a computational scientist at Argonne National Laboratory working in fluid mechanics, scientific machine learning, and high-performance computing."
+excerpt: "Junoh Jung develops computational methods for fluid and thermal systems at Argonne National Laboratory, combining fluid mechanics, scientific machine learning, and high-performance computing."
 ---
 
 <p class="eyebrow">About</p>
-<p class="lead">How can we predict and control complex flows when measurements are sparse and detailed simulations are too costly?</p>
+<p class="lead">How can we combine physics and machine learning to improve the simulation, prediction, and control of fluid and thermal systems?</p>
 
 I am a **Postdoctoral Appointee at Argonne National Laboratory**. My research combines fluid mechanics, scientific machine learning, and high-performance computing.
 

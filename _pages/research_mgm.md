@@ -2,15 +2,15 @@
 layout: single
 permalink: /research-mgm/
 title: "Research"
-excerpt: "Computational fluid dynamics, scientific machine learning, and high-performance computing for flow simulation, estimation, and control."
+excerpt: "Hybrid physics–machine learning for the modeling, simulation, prediction, and control of fluid and thermal systems."
 ---
 
 <p class="eyebrow">Fluid mechanics · Scientific machine learning · High-performance computing</p>
-<p class="lead">Physics and machine learning for flow simulation, estimation, and control.</p>
+<p class="lead">Hybrid physics–machine learning for the modeling, simulation, prediction, and control of fluid and thermal systems.</p>
 
-I develop computational methods for modeling, predicting, estimating, and controlling fluid flows. My research combines computational fluid dynamics, scientific machine learning, and high-performance computing, with experience spanning hybrid physics–ML simulation, resolvent-based estimation and control, and multi-fidelity turbulence simulation.
+At Argonne National Laboratory, I develop differentiable numerical methods for large-scale flow simulations. I use these methods to train neural networks to correct errors on coarse grids. A central question is how reliably these corrections work across a broad range of fluid and thermal systems.
 
-At Argonne National Laboratory, my work focuses on hybrid physics–ML methods for computational fluid dynamics. My doctoral research at the University of Michigan developed physics-based methods for flow estimation and control, following master’s research at RWTH Aachen on coupled turbulence simulation. Together, these experiences connect numerical-method development, fluid dynamics, and parallel scientific computing.
+My doctoral research at the University of Michigan focused on estimating and controlling airfoil wakes from sparse measurements. For my master’s thesis at RWTH Aachen, I developed a coupled RANS–LES method for simulating turbulent flow over a backward-facing step.
 
 <p class="action-links"><a class="primary-link" href="#hybrid-physics-ml">Hybrid physics–ML simulation</a> · <a href="#flow-estimation-and-control">Flow estimation and control</a> · <a href="#multi-fidelity-simulation">Multi-fidelity turbulence simulation</a></p>
 
@@ -31,7 +31,7 @@ For finite-element simulations, I study differentiable weak-form corrections and
 
 I also investigate agent-orchestrated multi-fidelity workflows for stable hybrid physics–machine-learning simulations. This direction coordinates numerical simulations and learned models across levels of fidelity. The AIAA SciTech 2027 contribution [C1](/publications/#conference-1) is forthcoming, and the related journal manuscript [M2](/publications/#in-preparation-1) is in preparation.
 
-A manuscript in preparation, [M1](/publications/#transient-conjugate-heat-transfer), extends differentiable hybrid physics–machine learning modeling to transient conjugate heat transfer.
+One application of these methods is transient conjugate heat transfer, where a fluid and a solid exchange heat over time. I describe this work in a manuscript in preparation, [M1](/publications/#transient-conjugate-heat-transfer).
 
 Within this broader hybrid physics–ML research program, physics-informed B-spline reconstruction (PI-BSR) combines flow data and physical information to reconstruct continuous flow fields. This work is useful for coarse-grid hybrid physics–ML simulation.
 

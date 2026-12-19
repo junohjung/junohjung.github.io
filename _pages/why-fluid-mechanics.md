@@ -46,7 +46,11 @@ When I traced the academic lineages of my two advisors, [Aaron Towne](https://at
 
 The arrows point to each scholar’s academic advisors and mentors. The right panel lists the [directors of the AIA](https://www3.aia.rwth-aachen.de/en/der-lehrstuhl/emeriti/) in chronological order.
 
-Tracing my academic roots has made me think about what I have learned from my teachers and what I hope to pass on to the people I advise. I want to study the foundations of fluid mechanics deeply enough to see where even our best models fall short. I hope that together we can advance our understanding of fluid motion and use what we learn to improve people’s lives.
+Tracing my academic roots has made me think about what I have learned from my teachers and what I hope to pass on to the people I advise.
+
+My curiosity began with the sound of a fighter jet. Over the years, it has grown into a broader interest in how we model, simulate, predict, and control physical systems. At Argonne, I have become just as curious about the computational methods themselves. How much can machine learning improve a physics-based simulation? When can we trust its predictions? Will a method developed for one physical system work for another?
+
+Fluid mechanics remains at the heart of my research. My goal is to extend these computational methods to a broad range of fluid and thermal systems. I hope we can explore these questions together and use what we learn to improve people’s lives.
 
 <p class="project-links"><a href="{{ '/files/Why-Fluid-Mechanics-v4.pdf' | relative_url }}">Read the essay and genealogy (PDF)</a> <a href="{{ '/' | relative_url }}">Back to About</a></p>
 
