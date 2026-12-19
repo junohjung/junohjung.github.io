@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1752" height="2728" viewBox="0 0 1752 2728" lang="en" role="img" aria-labelledby="title desc">
+<title id="title">Academic genealogy in fluid mechanics</title>
+<desc id="desc">Upward arrows trace thesis supervision, teaching, research assistance and correspondence. Junoh Jung’s Ph.D. advisor was Aaron Towne at Michigan, and his master’s advisor was Wolfgang Schröder at RWTH Aachen. Towne studied under Tim Colonius, whose advisors were Sanjiva K. Lele and Parviz Moin. Lele’s line leads through Sidney Leibovich and Geoffrey S. S. Ludford to Richard von Mises. Moin studied under William C. Reynolds, advised by William M. Kays and Stephen J. Kline. Kline studied under Ascher H. Shapiro. Schröder studied under Egon Krause, whose advisors were Antonio Ferri and Lu Ting. Ting’s line leads through Hanfried F. Ludloff and Ludwig Prandtl to August Föppl. Both routes meet at Felix Klein. August Föppl studied under Klein and Heinrich Bruns. Richard von Mises worked as Georg Hamel’s assistant. Hamel, David Hilbert and Ferdinand von Lindemann lead to Klein through thesis supervision. Klein attended Moritz Abraham Stern’s lectures. Stern studied under Carl Friedrich Gauss. The Bruns branch also reaches Gauss through Ernst Kummer and Heinrich Scherk. Klein studied under Rudolf Lipschitz and Julius Plücker. Dirichlet, Fourier and Poisson connect this school to Lagrange, whose early work Euler encouraged by letter. Johann Bernoulli mentored Euler after learning mathematics from his older brother Jacob. Daniel Bernoulli, Johann’s son and Euler’s colleague, is shown alongside Euler.  The AIA directors appear in reverse chronological order from bottom to top. Date ranges refer to lifespans and single years beside degrees indicate doctoral graduation. The arrows indicate succession at RWTH Aachen University.</desc>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<rect x="0" y="0" width="1752" height="2728" rx="0" stroke="none" stroke-width="0" fill="#FFFFFF"/>
+<text x="35" y="114" font-size="60" font-weight="700" fill="#15304a" text-anchor="start" letter-spacing="-1.5">Academic genealogy</text>
+<text x="35" y="187" font-size="60" font-weight="700" fill="#15304a" text-anchor="start" letter-spacing="-1.5">in fluid mechanics</text>
+<g id="edge-johann-jacob"><path d="M935 176 V148" fill="none" stroke="#526F82" stroke-width="3.5"/><path d="M935 136 l8 14 h-16 Z" fill="#526F82"/></g>
+<g id="edge-euler-johann"><path d="M660 327 V325 Q660 313 672 313 H874 Q886 313 886 301 V299" fill="none" stroke="#526F82" stroke-width="3.5"/><path d="M886 287 l8 14 h-16 Z" fill="#526F82"/></g>
+<g id="edge-daniel-johann"><path d="M1210 327 V325 Q1210 313 1198 313 H996 Q984 313 984 301 V299" fill="none" stroke="#526F82" stroke-width="3.5"/><path d="M984 287 l8 14 h-16 Z" fill="#526F82"/></g>
+<g id="edge-lagrange-euler"><path d="M660 478 V450" fill="none" stroke="#594584" stroke-width="3.5"/><path d="M660 438 l8 14 h-16 Z" fill="#594584"/></g>
+<g id="edge-fourier-lagrange"><path d="M226 629 V627 Q226 615 238 615 H587 Q599 615 599 603 V601" fill="none" stroke="#526F82" stroke-width="3.5"/><path d="M599 589 l8 14 h-16 Z" fill="#526F82"/></g>
+<g id="edge-poisson-lagrange"><path d="M660 629 V627 Q660 615 672 615 H709 Q721 615 721 603 V601" fill="none" stroke="#526F82" stroke-width="3.5"/><path d="M721 589 l8 14 h-16 Z" fill="#526F82"/></g>
+<g id="edge-dirichlet-fourier"><path d="M183 780 V752" fill="none" stroke="#526F82" stroke-width="3.5"/><path d="M183 740 l8 14 h-16 Z" fill="#526F82"/></g>
+<g id="edge-dirichlet-poisson"><path d="M269 780 V778 Q269 766 281 766 H588 Q600 766 600 754 V752" fill="none" stroke="#526F82" stroke-width="3.5"/><path d="M600 740 l8 14 h-16 Z" fill="#526F82"/></g>
+<g id="edge-pluecker-poisson"><path d="M690 931 V752" fill="none" stroke="#526F82" stroke-width="3.5"/><path d="M690 740 l8 14 h-16 Z" fill="#526F82"/></g>
+<g id="edge-lipschitz-dirichlet"><path d="M226 931 V903" fill="none" stroke="#526F82" stroke-width="3.5"/><path d="M226 891 l8 14 h-16 Z" fill="#526F82"/></g>
+<g id="edge-scherk-gauss"><path d="M1517 931 V871 Q1517 859 1505 859 H1372 Q1360 859 1360 847 V752" fill="none" stroke="#526F82" stroke-width="3.5"/><path d="M1360 740 l8 14 h-16 Z" fill="#526F82"/></g>
+<g id="edge-stern-gauss"><path d="M1084 931 V871 Q1084 859 1096 859 H1228 Q1240 859 1240 847 V752" fill="none" stroke="#526F82" stroke-width="3.5"/><path d="M1240 740 l8 14 h-16 Z" fill="#526F82"/></g>
+<g id="edge-klein-lipschitz"><path d="M575 1079 V1078 Q575 1067 564 1067 H237 Q226 1067 226 1056 V1054" fill="none" stroke="#526F82" stroke-width="3.5"/><path d="M226 1042 l8 14 h-16 Z" fill="#526F82"/></g>
+<g id="edge-klein-pluecker"><path d="M660 1079 V1054" fill="none" stroke="#526F82" stroke-width="3.5"/><path d="M660 1042 l8 14 h-16 Z" fill="#526F82"/></g>
+<g id="edge-klein-stern"><path d="M745 1079 V1078 Q745 1067 756 1067 H1073 Q1084 1067 1084 1056 V1054" fill="none" stroke="#526F82" stroke-width="3.5"/><path d="M1084 1042 l8 14 h-16 Z" fill="#526F82"/></g>
+<g id="edge-kummer-scherk"><path d="M1517 1082 V1054" fill="none" stroke="#138977" stroke-width="3.5"/><path d="M1517 1042 l8 14 h-16 Z" fill="#138977"/></g>
+<g id="edge-bruns-weierstrass"><path d="M1241 1233 V1231 Q1241 1219 1229 1219 H1096 Q1084 1219 1084 1207 V1205" fill="none" stroke="#138977" stroke-width="3.5"/><path d="M1084 1193 l8 14 h-16 Z" fill="#138977"/></g>
+<g id="edge-bruns-kummer"><path d="M1355 1233 V1231 Q1355 1219 1367 1219 H1505 Q1517 1219 1517 1207 V1205" fill="none" stroke="#138977" stroke-width="3.5"/><path d="M1517 1193 l8 14 h-16 Z" fill="#138977"/></g>
+<g id="edge-lindemann-klein"><path d="M342 1233 V1232 Q342 1221 353 1221 H584 Q595 1221 595 1210 V1208" fill="none" stroke="#306DA3" stroke-width="3.5"/><path d="M595 1196 l8 14 h-16 Z" fill="#306DA3"/></g>
+<g id="edge-hilbert-lindemann"><path d="M342 1384 V1356" fill="none" stroke="#306DA3" stroke-width="3.5"/><path d="M342 1344 l8 14 h-16 Z" fill="#306DA3"/></g>
+<g id="edge-hamel-hilbert"><path d="M342 1535 V1507" fill="none" stroke="#306DA3" stroke-width="3.5"/><path d="M342 1495 l8 14 h-16 Z" fill="#306DA3"/></g>
+<g id="edge-mises-hamel"><path d="M194 1686 V1684 Q194 1672 206 1672 H262 Q274 1672 274 1660 V1658" fill="none" stroke="#306DA3" stroke-width="3.5"/><path d="M274 1646 l8 14 h-16 Z" fill="#306DA3"/></g>
+<g id="edge-foeppl-klein"><path d="M900 1444 V1236 Q900 1224 888 1224 H737 Q725 1224 725 1212 V1208" fill="none" stroke="#138977" stroke-width="3.5"/><path d="M725 1196 l8 14 h-16 Z" fill="#138977"/></g>
+<g id="edge-foeppl-bruns"><path d="M1101 1444 V1420 Q1101 1408 1113 1408 H1286 Q1298 1408 1298 1396 V1356" fill="none" stroke="#138977" stroke-width="3.5"/><path d="M1298 1344 l8 14 h-16 Z" fill="#138977"/></g>
+<g id="edge-prandtl-foeppl"><path d="M1070 1686 V1567" fill="none" stroke="#138977" stroke-width="3.5"/><path d="M1070 1555 l8 14 h-16 Z" fill="#138977"/></g>
+<g id="edge-ludloff-prandtl"><path d="M1170 1913 V1809" fill="none" stroke="#138977" stroke-width="3.5"/><path d="M1170 1797 l8 14 h-16 Z" fill="#138977"/></g>
+<g id="edge-ting-ludloff"><path d="M1170 2139 V2036" fill="none" stroke="#138977" stroke-width="3.5"/><path d="M1170 2024 l8 14 h-16 Z" fill="#138977"/></g>
+<g id="edge-ludford-mises"><path d="M194 1837 V1809" fill="none" stroke="#306DA3" stroke-width="3.5"/><path d="M194 1797 l8 14 h-16 Z" fill="#306DA3"/></g>
+<g id="edge-leibovich-ludford"><path d="M194 1988 V1960" fill="none" stroke="#306DA3" stroke-width="3.5"/><path d="M194 1948 l8 14 h-16 Z" fill="#306DA3"/></g>
+<g id="edge-lele-leibovich"><path d="M194 2139 V2111" fill="none" stroke="#306DA3" stroke-width="3.5"/><path d="M194 2099 l8 14 h-16 Z" fill="#306DA3"/></g>
+<g id="edge-kline-shapiro"><path d="M531 1837 V1809" fill="none" stroke="#306DA3" stroke-width="3.5"/><path d="M531 1797 l8 14 h-16 Z" fill="#306DA3"/></g>
+<g id="edge-reynolds-kline"><path d="M632 1988 V1986 Q632 1974 620 1974 H543 Q531 1974 531 1962 V1960" fill="none" stroke="#306DA3" stroke-width="3.5"/><path d="M531 1948 l8 14 h-16 Z" fill="#306DA3"/></g>
+<g id="edge-reynolds-kays"><path d="M752 1988 V1986 Q752 1974 764 1974 H842 Q854 1974 854 1962 V1960" fill="none" stroke="#306DA3" stroke-width="3.5"/><path d="M854 1948 l8 14 h-16 Z" fill="#306DA3"/></g>
+<g id="edge-moin-reynolds"><path d="M531 2139 V2137 Q531 2125 543 2125 H680 Q692 2125 692 2113 V2111" fill="none" stroke="#306DA3" stroke-width="3.5"/><path d="M692 2099 l8 14 h-16 Z" fill="#306DA3"/></g>
+<g id="edge-colonius-lele"><path d="M298 2290 V2288 Q298 2276 286 2276 H206 Q194 2276 194 2264 V2262" fill="none" stroke="#306DA3" stroke-width="3.5"/><path d="M194 2250 l8 14 h-16 Z" fill="#306DA3"/></g>
+<g id="edge-colonius-moin"><path d="M424 2290 V2288 Q424 2276 436 2276 H519 Q531 2276 531 2264 V2262" fill="none" stroke="#306DA3" stroke-width="3.5"/><path d="M531 2250 l8 14 h-16 Z" fill="#306DA3"/></g>
+<g id="edge-krause-ferri"><path d="M949 2290 V2288 Q949 2276 937 2276 H866 Q854 2276 854 2264 V2262" fill="none" stroke="#138977" stroke-width="3.5"/><path d="M854 2250 l8 14 h-16 Z" fill="#138977"/></g>
+<g id="edge-krause-ting"><path d="M1075 2290 V2288 Q1075 2276 1087 2276 H1158 Q1170 2276 1170 2264 V2262" fill="none" stroke="#138977" stroke-width="3.5"/><path d="M1170 2250 l8 14 h-16 Z" fill="#138977"/></g>
+<g id="edge-towne-colonius"><path d="M361 2438.5 V2413" fill="none" stroke="#306DA3" stroke-width="3.5"/><path d="M361 2401 l8 14 h-16 Z" fill="#306DA3"/></g>
+<g id="edge-schroeder-krause"><path d="M1012 2438.5 V2413" fill="none" stroke="#138977" stroke-width="3.5"/><path d="M1012 2401 l8 14 h-16 Z" fill="#138977"/></g>
+<g id="edge-jung-towne"><path d="M628 2589 V2588 Q628 2578 618 2578 H371 Q361 2578 361 2568 V2566.5" fill="none" stroke="#306DA3" stroke-width="3.5"/><path d="M361 2554.5 l8 14 h-16 Z" fill="#306DA3"/></g>
+<g id="edge-jung-schroeder"><path d="M744 2589 V2588 Q744 2578 754 2578 H1002 Q1012 2578 1012 2568 V2566.5" fill="none" stroke="#138977" stroke-width="3.5"/><path d="M1012 2554.5 l8 14 h-16 Z" fill="#138977"/></g>
+<g id="jacob" transform="translate(935 80)">
+<rect x="-220" y="-54" width="440" height="108" rx="10" stroke="#D4A14B" stroke-width="2" fill="#FFF4DC"/>
+<text x="0" y="-20" font-size="31.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Jacob Bernoulli</text>
+<text x="0" y="11" font-size="25.65" font-weight="400" fill="#895008" text-anchor="middle" letter-spacing="-0.22">Bernoulli numbers</text>
+<text x="0" y="40" font-size="24.5" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1655–1705</text>
+</g>
+<g id="johann" transform="translate(935 231)">
+<rect x="-220" y="-54" width="440" height="108" rx="10" stroke="#D4A14B" stroke-width="2" fill="#FFF4DC"/>
+<text x="0" y="-20" font-size="31.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Johann Bernoulli</text>
+<text x="0" y="11" font-size="25.65" font-weight="400" fill="#895008" text-anchor="middle" letter-spacing="-0.22">Brachistochrone</text>
+<text x="0" y="40" font-size="23.3" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1667–1748  ·  MD 1694</text>
+</g>
+<g id="euler" transform="translate(660 382)">
+<rect x="-222.5" y="-54" width="445" height="108" rx="10" stroke="#D4A14B" stroke-width="2" fill="#FFF4DC"/>
+<text x="0" y="-20" font-size="32.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Leonhard Euler</text>
+<text x="0" y="11" font-size="25.65" font-weight="400" fill="#895008" text-anchor="middle" letter-spacing="-0.22">Euler equations</text>
+<text x="0" y="40" font-size="24.5" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1707–1783</text>
+</g>
+<g id="daniel" transform="translate(1210 382)">
+<rect x="-222.5" y="-54" width="445" height="108" rx="10" stroke="#D4A14B" stroke-width="2" fill="#FFF4DC"/>
+<text x="0" y="-20" font-size="31.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Daniel Bernoulli</text>
+<text x="0" y="11" font-size="25.65" font-weight="400" fill="#895008" text-anchor="middle" letter-spacing="-0.22">Bernoulli’s principle</text>
+<text x="0" y="40" font-size="23.3" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1700–1782  ·  MD 1733</text>
+</g>
+<g id="lagrange" transform="translate(660 533)">
+<rect x="-222.5" y="-54" width="445" height="108" rx="10" stroke="#9DB4C6" stroke-width="2" fill="#F5F8FB"/>
+<text x="0" y="-20" font-size="29.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Joseph-Louis Lagrange</text>
+<text x="0" y="11" font-size="25.65" font-weight="400" fill="#3B596E" text-anchor="middle" letter-spacing="-0.22">Analytical mechanics</text>
+<text x="0" y="40" font-size="24.5" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1736–1813</text>
+</g>
+<g id="fourier" transform="translate(226 684)">
+<rect x="-190" y="-54" width="380" height="108" rx="10" stroke="#9DB4C6" stroke-width="2" fill="#F5F8FB"/>
+<text x="0" y="-20" font-size="28.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Joseph Fourier</text>
+<text x="0" y="11" font-size="24.65" font-weight="400" fill="#3B596E" text-anchor="middle" letter-spacing="-0.22">Fourier series</text>
+<text x="0" y="40" font-size="24.5" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1768–1830</text>
+</g>
+<g id="poisson" transform="translate(660 684)">
+<rect x="-202" y="-54" width="404" height="108" rx="10" stroke="#9DB4C6" stroke-width="2" fill="#F5F8FB"/>
+<text x="0" y="-20" font-size="28.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Siméon Denis Poisson</text>
+<text x="0" y="11" font-size="24.65" font-weight="400" fill="#3B596E" text-anchor="middle" letter-spacing="-0.22">Poisson’s equation</text>
+<text x="0" y="40" font-size="24.5" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1781–1840</text>
+</g>
+<g id="gauss" transform="translate(1300 684)">
+<rect x="-225.5" y="-54" width="451" height="108" rx="10" stroke="#D4A14B" stroke-width="2" fill="#FFF4DC"/>
+<text x="0" y="-20" font-size="31.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Carl Friedrich Gauss</text>
+<text x="0" y="11" font-size="25.65" font-weight="400" fill="#895008" text-anchor="middle" letter-spacing="-0.22">Least squares</text>
+<text x="0" y="40" font-size="23.3" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1777–1855  ·  Doctorate 1799</text>
+</g>
+<g id="dirichlet" transform="translate(226 835)">
+<rect x="-192.5" y="-54" width="385" height="108" rx="10" stroke="#9DB4C6" stroke-width="2" fill="#F5F8FB"/>
+<text x="0" y="-20" font-size="28.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">P. G. Lejeune Dirichlet</text>
+<text x="0" y="11" font-size="24.65" font-weight="400" fill="#3B596E" text-anchor="middle" letter-spacing="-0.22">Dirichlet problem</text>
+<text x="0" y="40" font-size="24.5" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1805–1859</text>
+</g>
+<g id="lipschitz" transform="translate(226 986)">
+<rect x="-192.5" y="-54" width="385" height="108" rx="10" stroke="#9DB4C6" stroke-width="2" fill="#F5F8FB"/>
+<text x="0" y="-20" font-size="28.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Rudolf Lipschitz</text>
+<text x="0" y="11" font-size="24.65" font-weight="400" fill="#3B596E" text-anchor="middle" letter-spacing="-0.22">Lipschitz continuity</text>
+<text x="0" y="40" font-size="23.3" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1832–1903  ·  Doctorate 1853</text>
+</g>
+<g id="pluecker" transform="translate(660 986)">
+<rect x="-188" y="-54" width="376" height="108" rx="10" stroke="#9DB4C6" stroke-width="2" fill="#F5F8FB"/>
+<text x="0" y="-20" font-size="28.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Julius Plücker</text>
+<text x="0" y="11" font-size="24.65" font-weight="400" fill="#3B596E" text-anchor="middle" letter-spacing="-0.22">Plücker coordinates</text>
+<text x="0" y="40" font-size="23.3" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1801–1868  ·  Doctorate 1823</text>
+</g>
+<g id="stern" transform="translate(1084 986)">
+<rect x="-193.5" y="-54" width="387" height="108" rx="10" stroke="#9DB4C6" stroke-width="2" fill="#F5F8FB"/>
+<text x="0" y="-20" font-size="28.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Moritz Abraham Stern</text>
+<text x="0" y="11" font-size="24.65" font-weight="400" fill="#3B596E" text-anchor="middle" letter-spacing="-0.22">Stern–Brocot tree</text>
+<text x="0" y="40" font-size="23.3" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1807–1894  ·  Doctorate 1829</text>
+</g>
+<g id="scherk" transform="translate(1517 986)">
+<rect x="-185" y="-54" width="370" height="108" rx="10" stroke="#9DB4C6" stroke-width="2" fill="#F5F8FB"/>
+<text x="0" y="-20" font-size="28.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Heinrich F. Scherk</text>
+<text x="0" y="11" font-size="24.65" font-weight="400" fill="#3B596E" text-anchor="middle" letter-spacing="-0.22">Minimal surfaces</text>
+<text x="0" y="40" font-size="23.3" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1798–1885  ·  Doctorate 1823</text>
+</g>
+<g id="klein" transform="translate(660 1137)">
+<rect x="-217" y="-57" width="434" height="114" rx="10" stroke="none" stroke-width="2" fill="#594584"/>
+<text x="0" y="-20" font-size="33.7" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-0.5">Felix Klein</text>
+<text x="0" y="11" font-size="25.65" font-weight="400" fill="white" text-anchor="middle" letter-spacing="-0.22">Erlangen program</text>
+<text x="0" y="40" font-size="23.3" font-weight="400" fill="#fff" text-anchor="middle" letter-spacing="-0.18">1849–1925  ·  Doctorate 1868</text>
+</g>
+<g id="kummer" transform="translate(1517 1137)">
+<rect x="-186" y="-54" width="372" height="108" rx="10" stroke="#84BFB5" stroke-width="2" fill="#EFF9F6"/>
+<text x="0" y="-20" font-size="28.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Ernst Eduard Kummer</text>
+<text x="0" y="11" font-size="24.65" font-weight="400" fill="#006E61" text-anchor="middle" letter-spacing="-0.22">Ideal numbers</text>
+<text x="0" y="40" font-size="23.3" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1810–1893  ·  Doctorate 1831</text>
+</g>
+<g id="weierstrass" transform="translate(1084 1137)">
+<rect x="-183.5" y="-54" width="367" height="108" rx="10" stroke="#84BFB5" stroke-width="2" fill="#EFF9F6"/>
+<text x="0" y="-20" font-size="28.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Karl Weierstrass</text>
+<text x="0" y="11" font-size="24.65" font-weight="400" fill="#006E61" text-anchor="middle" letter-spacing="-0.22">Complex analysis</text>
+<text x="0" y="40" font-size="24.5" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1815–1897</text>
+</g>
+<g id="lindemann" transform="translate(342 1288)">
+<rect x="-242" y="-54" width="484" height="108" rx="10" stroke="#94B8DC" stroke-width="2" fill="#F0F6FE"/>
+<text x="0" y="-20" font-size="29.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Ferdinand von Lindemann</text>
+<text x="0" y="11" font-size="25.65" font-weight="400" fill="#225B8F" text-anchor="middle" letter-spacing="-0.22">π’s transcendence</text>
+<text x="0" y="40" font-size="23.3" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1852–1939  ·  Doctorate 1873</text>
+</g>
+<g id="bruns" transform="translate(1298 1288)">
+<rect x="-200" y="-54" width="400" height="108" rx="10" stroke="#84BFB5" stroke-width="2" fill="#EFF9F6"/>
+<text x="0" y="-20" font-size="29.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Heinrich Bruns</text>
+<text x="0" y="11" font-size="25.65" font-weight="400" fill="#006E61" text-anchor="middle" letter-spacing="-0.22">Three-body problem</text>
+<text x="0" y="40" font-size="23.3" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1848–1919  ·  Doctorate 1871</text>
+</g>
+<g id="hilbert" transform="translate(342 1439)">
+<rect x="-210" y="-54" width="420" height="108" rx="10" stroke="#94B8DC" stroke-width="2" fill="#F0F6FE"/>
+<text x="0" y="-20" font-size="30.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">David Hilbert</text>
+<text x="0" y="11" font-size="25.65" font-weight="400" fill="#225B8F" text-anchor="middle" letter-spacing="-0.22">Hilbert space</text>
+<text x="0" y="40" font-size="23.3" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1862–1943  ·  Doctorate 1885</text>
+</g>
+<g id="hamel" transform="translate(342 1590)">
+<rect x="-210" y="-54" width="420" height="108" rx="10" stroke="#94B8DC" stroke-width="2" fill="#F0F6FE"/>
+<text x="0" y="-20" font-size="30.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Georg Hamel</text>
+<text x="0" y="11" font-size="25.65" font-weight="400" fill="#225B8F" text-anchor="middle" letter-spacing="-0.22">Hamel basis</text>
+<text x="0" y="40" font-size="23.3" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1877–1954  ·  Doctorate 1901</text>
+</g>
+<g id="foeppl" transform="translate(1001 1499)">
+<rect x="-226" y="-54" width="452" height="108" rx="10" stroke="#84BFB5" stroke-width="2" fill="#EFF9F6"/>
+<text x="0" y="-20" font-size="30.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">August Föppl</text>
+<text x="0" y="11" font-size="25.65" font-weight="400" fill="#006E61" text-anchor="middle" letter-spacing="-0.22">Engineering mechanics</text>
+<text x="0" y="40" font-size="23.3" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1854–1924  ·  Dr. phil. 1886</text>
+</g>
+<g id="mises" transform="translate(194 1741)">
+<rect x="-165.5" y="-54" width="331" height="108" rx="10" stroke="#94B8DC" stroke-width="2" fill="#F0F6FE"/>
+<text x="0" y="-20" font-size="27.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Richard von Mises</text>
+<text x="0" y="11" font-size="24.65" font-weight="400" fill="#225B8F" text-anchor="middle" letter-spacing="-0.22">Yield criterion</text>
+<text x="0" y="40" font-size="22.2" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1883–1953  ·  Dr. techn. 1908</text>
+</g>
+<g id="shapiro" transform="translate(531 1741)">
+<rect x="-155" y="-54" width="310" height="108" rx="10" stroke="#94B8DC" stroke-width="2" fill="#F0F6FE"/>
+<text x="0" y="-20" font-size="26.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Ascher H. Shapiro</text>
+<text x="0" y="11" font-size="24.65" font-weight="400" fill="#225B8F" text-anchor="middle" letter-spacing="-0.22">Biofluid mechanics</text>
+<text x="0" y="40" font-size="22.2" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1916–2004  ·  ScD 1946</text>
+</g>
+<g id="prandtl" transform="translate(1070 1741)">
+<rect x="-208" y="-54" width="416" height="108" rx="10" stroke="#84BFB5" stroke-width="2" fill="#EFF9F6"/>
+<text x="0" y="-20" font-size="30.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Ludwig Prandtl</text>
+<text x="0" y="11" font-size="25.65" font-weight="400" fill="#006E61" text-anchor="middle" letter-spacing="-0.22">Boundary layers</text>
+<text x="0" y="40" font-size="23.3" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1875–1953  ·  Dr. phil. 1900</text>
+</g>
+<g id="ludford" transform="translate(194 1892)">
+<rect x="-165.5" y="-54" width="331" height="108" rx="10" stroke="#94B8DC" stroke-width="2" fill="#F0F6FE"/>
+<text x="0" y="-20" font-size="26.3" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Geoffrey S. S. Ludford</text>
+<text x="0" y="11" font-size="24.65" font-weight="400" fill="#225B8F" text-anchor="middle" letter-spacing="-0.22">Compressible flow</text>
+<text x="0" y="40" font-size="22.2" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1928–1986  ·  PhD 1951</text>
+</g>
+<g id="kline" transform="translate(531 1892)">
+<rect x="-155" y="-54" width="310" height="108" rx="10" stroke="#94B8DC" stroke-width="2" fill="#F0F6FE"/>
+<text x="0" y="-20" font-size="26.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Stephen J. Kline</text>
+<text x="0" y="11" font-size="24.65" font-weight="400" fill="#225B8F" text-anchor="middle" letter-spacing="-0.22">Low-speed streaks</text>
+<text x="0" y="40" font-size="22.2" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1922–1997  ·  ScD 1952</text>
+</g>
+<g id="kays" transform="translate(854 1892)">
+<rect x="-151" y="-54" width="302" height="108" rx="10" stroke="#94B8DC" stroke-width="2" fill="#F0F6FE"/>
+<text x="0" y="-20" font-size="26.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">William M. Kays</text>
+<text x="0" y="11" font-size="24.65" font-weight="400" fill="#225B8F" text-anchor="middle" letter-spacing="-0.22">Heat exchangers</text>
+<text x="0" y="40" font-size="22.2" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1920–2018  ·  PhD 1951</text>
+</g>
+<g id="ludloff" transform="translate(1170 1968)">
+<rect x="-149" y="-54" width="298" height="108" rx="10" stroke="#84BFB5" stroke-width="2" fill="#EFF9F6"/>
+<text x="0" y="-20" font-size="26.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Hanfried F. Ludloff</text>
+<text x="0" y="11" font-size="24.65" font-weight="400" fill="#006E61" text-anchor="middle" letter-spacing="-0.22">Shock diffraction</text>
+<text x="0" y="40" font-size="22.2" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1899–1987  ·  Dr. phil. 1924</text>
+</g>
+<g id="leibovich" transform="translate(194 2043)">
+<rect x="-165.5" y="-54" width="331" height="108" rx="10" stroke="#94B8DC" stroke-width="2" fill="#F0F6FE"/>
+<text x="0" y="-20" font-size="27.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Sidney Leibovich</text>
+<text x="0" y="11" font-size="24.65" font-weight="400" fill="#225B8F" text-anchor="middle" letter-spacing="-0.22">Vortex breakdown</text>
+<text x="0" y="40" font-size="24.5" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">PhD 1965</text>
+</g>
+<g id="reynolds" transform="translate(692 2043)">
+<rect x="-195" y="-54" width="390" height="108" rx="10" stroke="#94B8DC" stroke-width="2" fill="#F0F6FE"/>
+<text x="0" y="-20" font-size="27.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">William C. Reynolds</text>
+<text x="0" y="11" font-size="24.65" font-weight="400" fill="#225B8F" text-anchor="middle" letter-spacing="-0.22">Triple decomposition</text>
+<text x="0" y="40" font-size="23.3" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1933–2004  ·  PhD 1957</text>
+</g>
+<g id="lele" transform="translate(194 2194)">
+<rect x="-165.5" y="-54" width="331" height="108" rx="10" stroke="#94B8DC" stroke-width="2" fill="#F0F6FE"/>
+<text x="0" y="-20" font-size="27.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Sanjiva K. Lele</text>
+<text x="0" y="11" font-size="24.65" font-weight="400" fill="#225B8F" text-anchor="middle" letter-spacing="-0.22">Compact schemes</text>
+<text x="0" y="40" font-size="24.5" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">PhD 1985</text>
+</g>
+<g id="moin" transform="translate(531 2194)">
+<rect x="-155" y="-54" width="310" height="108" rx="10" stroke="#94B8DC" stroke-width="2" fill="#F0F6FE"/>
+<text x="0" y="-20" font-size="27.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Parviz Moin</text>
+<text x="0" y="11" font-size="23.65" font-weight="400" fill="#225B8F" text-anchor="middle" letter-spacing="-0.22">Turbulence simulation</text>
+<text x="0" y="40" font-size="24.5" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">PhD 1978</text>
+</g>
+<g id="ferri" transform="translate(854 2194)">
+<rect x="-151" y="-54" width="302" height="108" rx="10" stroke="#84BFB5" stroke-width="2" fill="#EFF9F6"/>
+<text x="0" y="-20" font-size="27.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Antonio Ferri</text>
+<text x="0" y="11" font-size="23.65" font-weight="400" fill="#006E61" text-anchor="middle" letter-spacing="-0.22">Supersonic combustion</text>
+<text x="0" y="40" font-size="24.5" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1912–1975</text>
+</g>
+<g id="ting" transform="translate(1170 2194)">
+<rect x="-149" y="-54" width="298" height="108" rx="10" stroke="#84BFB5" stroke-width="2" fill="#EFF9F6"/>
+<text x="0" y="-20" font-size="27.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Lu Ting</text>
+<text x="0" y="11" font-size="24.65" font-weight="400" fill="#006E61" text-anchor="middle" letter-spacing="-0.22">Vortex dynamics</text>
+<text x="0" y="40" font-size="22.2" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1925–2025  ·  PhD 1951</text>
+</g>
+<g id="colonius" transform="translate(361 2345)">
+<rect x="-216.5" y="-54" width="433" height="108" rx="10" stroke="#94B8DC" stroke-width="2" fill="#F0F6FE"/>
+<text x="0" y="-20" font-size="30.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Tim Colonius</text>
+<text x="0" y="11" font-size="25.65" font-weight="400" fill="#225B8F" text-anchor="middle" letter-spacing="-0.22">Jet noise</text>
+<text x="0" y="40" font-size="24.5" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">PhD 1994</text>
+</g>
+<g id="krause" transform="translate(1012 2345)">
+<rect x="-216.5" y="-54" width="433" height="108" rx="10" stroke="#84BFB5" stroke-width="2" fill="#EFF9F6"/>
+<text x="0" y="-20" font-size="30.7" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Egon Krause</text>
+<text x="0" y="11" font-size="25.65" font-weight="400" fill="#006E61" text-anchor="middle" letter-spacing="-0.22">Computational aerodynamics</text>
+<text x="0" y="40" font-size="23.3" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1933–2025  ·  PhD 1966</text>
+</g>
+<g id="towne" transform="translate(361 2496)">
+<rect x="-239" y="-56.5" width="478" height="113" rx="10" stroke="none" stroke-width="2" fill="#1E598E"/>
+<text x="0" y="-20" font-size="32.7" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-0.5">Aaron Towne</text>
+<text x="0" y="11" font-size="26.65" font-weight="400" fill="white" text-anchor="middle" letter-spacing="-0.22">SPOD</text>
+<text x="0" y="40" font-size="24.5" font-weight="400" fill="#fff" text-anchor="middle" letter-spacing="-0.18">PhD 2016</text>
+</g>
+<g id="schroeder" transform="translate(1012 2496)">
+<rect x="-239" y="-56.5" width="478" height="113" rx="10" stroke="none" stroke-width="2" fill="#007266"/>
+<text x="0" y="-20" font-size="32.7" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-0.5">Wolfgang Schröder</text>
+<text x="0" y="11" font-size="25.65" font-weight="400" fill="white" text-anchor="middle" letter-spacing="-0.22">Computational aeroacoustics</text>
+<text x="0" y="40" font-size="24.5" font-weight="400" fill="#fff" text-anchor="middle" letter-spacing="-0.18">Dr.-Ing. 1987</text>
+</g>
+<g id="jung" transform="translate(686 2647)">
+<rect x="-215" y="-57" width="430" height="114" rx="10" stroke="none" stroke-width="2" fill="#132F48"/>
+<text x="0" y="-7" font-size="33.7" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-0.5">Junoh Jung</text>
+<text x="0" y="29" font-size="24.5" font-weight="400" fill="#fff" text-anchor="middle" letter-spacing="-0.18">PhD 2024</text>
+</g>
+<rect x="1349" y="1419" width="386" height="1284" rx="14" stroke="none" stroke-width="0" fill="#FAF7F1"/>
+<text x="1542" y="1467" font-size="30" font-weight="700" fill="#975528" text-anchor="middle" letter-spacing="0">RWTH Aachen</text>
+<text x="1542" y="1508" font-size="33" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="0">AIA Directors</text>
+<g id="edge-head-1-head-0"><path d="M1542 1686 V1658" fill="none" stroke="#975528" stroke-width="3.5"/><path d="M1542 1646 l8 14 h-16 Z" fill="#975528"/></g>
+<g id="edge-head-2-head-1"><path d="M1542 1837 V1809" fill="none" stroke="#975528" stroke-width="3.5"/><path d="M1542 1797 l8 14 h-16 Z" fill="#975528"/></g>
+<g id="edge-head-3-head-2"><path d="M1542 1988 V1960" fill="none" stroke="#975528" stroke-width="3.5"/><path d="M1542 1948 l8 14 h-16 Z" fill="#975528"/></g>
+<g id="edge-head-4-head-3"><path d="M1542 2139 V2111" fill="none" stroke="#975528" stroke-width="3.5"/><path d="M1542 2099 l8 14 h-16 Z" fill="#975528"/></g>
+<g id="edge-head-5-head-4"><path d="M1542 2290 V2262" fill="none" stroke="#975528" stroke-width="3.5"/><path d="M1542 2250 l8 14 h-16 Z" fill="#975528"/></g>
+<g id="edge-head-6-head-5"><path d="M1542 2441 V2413" fill="none" stroke="#975528" stroke-width="3.5"/><path d="M1542 2401 l8 14 h-16 Z" fill="#975528"/></g>
+<g id="edge-head-7-head-6"><path d="M1542 2592 V2564" fill="none" stroke="#975528" stroke-width="3.5"/><path d="M1542 2552 l8 14 h-16 Z" fill="#975528"/></g>
+<g id="head-0" transform="translate(1542 1590)">
+<rect x="-172" y="-54" width="344" height="108" rx="10" stroke="#D4BAA2" stroke-width="2" fill="white"/>
+<text x="0" y="-20" font-size="27.099999999999998" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Hans Jacob Reissner</text>
+<text x="0" y="11" font-size="24.15" font-weight="400" fill="#884823" text-anchor="middle" letter-spacing="-0.22">All-metal aircraft</text>
+<text x="0" y="40" font-size="22.2" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1874–1967  ·  Dr.-Ing. 1902</text>
+</g>
+<g id="head-1" transform="translate(1542 1741)">
+<rect x="-172" y="-54" width="344" height="108" rx="10" stroke="#D4BAA2" stroke-width="2" fill="white"/>
+<text x="0" y="-20" font-size="27.099999999999998" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Theodore von Kármán</text>
+<text x="0" y="11" font-size="24.15" font-weight="400" fill="#884823" text-anchor="middle" letter-spacing="-0.22">Vortex street</text>
+<text x="0" y="40" font-size="22.2" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1881–1963  ·  Doctorate 1908</text>
+</g>
+<g id="head-2" transform="translate(1542 1892)">
+<rect x="-172" y="-54" width="344" height="108" rx="10" stroke="#D4BAA2" stroke-width="2" fill="white"/>
+<text x="0" y="-20" font-size="27.099999999999998" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Carl Wieselsberger</text>
+<text x="0" y="11" font-size="24.15" font-weight="400" fill="#884823" text-anchor="middle" letter-spacing="-0.22">Cylinder drag</text>
+<text x="0" y="40" font-size="22.2" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1887–1941  ·  Dr. 1913, 1922</text>
+</g>
+<g id="head-3" transform="translate(1542 2043)">
+<rect x="-172" y="-54" width="344" height="108" rx="10" stroke="#D4BAA2" stroke-width="2" fill="white"/>
+<text x="0" y="-20" font-size="27.099999999999998" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Friedrich Seewald</text>
+<text x="0" y="11" font-size="24.15" font-weight="400" fill="#884823" text-anchor="middle" letter-spacing="-0.22">Propeller stresses</text>
+<text x="0" y="40" font-size="22.2" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1895–1974  ·  Dr.-Ing. 1924</text>
+</g>
+<g id="head-4" transform="translate(1542 2194)">
+<rect x="-172" y="-54" width="344" height="108" rx="10" stroke="#D4BAA2" stroke-width="2" fill="white"/>
+<text x="0" y="-20" font-size="27.099999999999998" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Alexander Naumann</text>
+<text x="0" y="11" font-size="24.15" font-weight="400" fill="#884823" text-anchor="middle" letter-spacing="-0.22">Supersonic aerodynamics</text>
+<text x="0" y="40" font-size="22.2" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1905–1983  ·  Doctorate 1931</text>
+</g>
+<g id="head-5" transform="translate(1542 2345)">
+<rect x="-172" y="-54" width="344" height="108" rx="10" stroke="#84BFB5" stroke-width="2" fill="#EFF9F6"/>
+<text x="0" y="-20" font-size="27.099999999999998" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Egon Krause</text>
+<text x="0" y="11" font-size="23.15" font-weight="400" fill="#006E61" text-anchor="middle" letter-spacing="-0.22">Computational aerodynamics</text>
+<text x="0" y="40" font-size="22.2" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">1933–2025  ·  PhD 1966</text>
+</g>
+<g id="head-6" transform="translate(1542 2496)">
+<rect x="-172" y="-54" width="344" height="108" rx="10" stroke="none" stroke-width="2" fill="#007266"/>
+<text x="0" y="-20" font-size="27.099999999999998" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-0.5">Wolfgang Schröder</text>
+<text x="0" y="11" font-size="23.15" font-weight="400" fill="white" text-anchor="middle" letter-spacing="-0.22">Computational aeroacoustics</text>
+<text x="0" y="40" font-size="24.5" font-weight="400" fill="#fff" text-anchor="middle" letter-spacing="-0.18">Dr.-Ing. 1987</text>
+</g>
+<g id="head-7" transform="translate(1542 2647)">
+<rect x="-172" y="-54" width="344" height="108" rx="10" stroke="#D4BAA2" stroke-width="2" fill="white"/>
+<text x="0" y="-20" font-size="27.099999999999998" font-weight="700" fill="#15304a" text-anchor="middle" letter-spacing="-0.5">Dominik Krug</text>
+<text x="0" y="11" font-size="24.15" font-weight="400" fill="#884823" text-anchor="middle" letter-spacing="-0.22">Bubble–particle collisions</text>
+<text x="0" y="40" font-size="24.5" font-weight="400" fill="#40586B" text-anchor="middle" letter-spacing="-0.18">PhD 2014</text>
+</g>
+</g>
+</svg>

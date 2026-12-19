@@ -6,13 +6,21 @@ excerpt: "Junoh Jung is a computational scientist at Argonne National Laboratory
 ---
 
 <p class="eyebrow">About</p>
-<p class="lead">Connecting fluid mechanics, machine learning, and high-performance computing.</p>
+<p class="lead">How can we predict and control complex flows when measurements are sparse and detailed simulations are too costly?</p>
 
-I am a **Postdoctoral Appointee in the Mathematics and Computer Science Division at Argonne National Laboratory**, working with Emil Constantinescu (supervisor) and Bethany Lusch (mentor).
+I am a **Postdoctoral Appointee at Argonne National Laboratory**. My research combines fluid mechanics, scientific machine learning, and high-performance computing.
 
-I received my **Ph.D. in Mechanical Engineering from the University of Michigan in December 2024**, advised by Aaron Towne. I previously earned an M.S. in Aerospace Engineering from RWTH Aachen University and a B.S. in Mechanical and System Design Engineering from Hongik University.
+At the University of Michigan, I studied how a few sensors on an airfoil can reveal the flow in its wake and guide [feedback control]({{ '/research-mgm/' | relative_url }}#flow-estimation-and-control). At Argonne, I develop [Diff-NekRS]({{ '/research-mgm/' | relative_url }}#hybrid-physics-ml), which uses machine learning to correct errors in coarse-grid flow simulations as they run.
 
-At Argonne, I have led an LDRD project as sole principal investigator and an ALCF Director’s Discretionary project supported by 45,000 node-hours of computing time. Further details on my appointments, research support, and professional service are available in my [CV](/cv/).
+I earned my Ph.D. in Mechanical Engineering from the University of Michigan in December 2024. At Argonne, I have led an LDRD project as sole principal investigator. My [CV]({{ '/cv/' | relative_url }}) includes my research support and [teaching experience]({{ '/teaching-talks/' | relative_url }}#teaching).
+
+<section class="why-fluid-mechanics" aria-labelledby="why-fluid-mechanics" markdown="1">
+
+<h2 id="why-fluid-mechanics">Why fluid mechanics?</h2>
+
+[Read the essay and explore my academic genealogy]({{ '/why-fluid-mechanics/' | relative_url }})
+
+</section>
 
 ## Contact
 
