@@ -44,7 +44,7 @@ When I traced the academic lineages of my two advisors, [Aaron Towne](https://at
   <figcaption><a href="{{ '/images/fluid-mechanics-genealogy-v4.svg' | relative_url }}">View full-size genealogy (SVG)</a></figcaption>
 </figure>
 
-The arrows trace thesis supervision, teaching, research assistantships and [correspondence](https://mathshistory.st-andrews.ac.uk/Biographies/Lagrange/). The right panel shows the succession of [AIA directors](https://www3.aia.rwth-aachen.de/en/der-lehrstuhl/emeriti/).
+The arrows point to each scholar’s academic advisors and mentors. The right panel lists the [directors of the AIA](https://www3.aia.rwth-aachen.de/en/der-lehrstuhl/emeriti/) in chronological order.
 
 Tracing my academic roots has made me think about what I have learned from my teachers and what I hope to pass on to the people I advise. I want to study the foundations of fluid mechanics deeply enough to see where even our best models fall short. I hope that together we can advance our understanding of fluid motion and use what we learn to improve people’s lives.
 
