@@ -20,32 +20,40 @@ My doctoral research at the University of Michigan focused on estimating and con
 
 My work combines physics-based flow simulation with machine learning to improve coarse-grid spectral-element computations. This research addresses the balance between predictive accuracy and computational cost in large-scale fluid simulation.
 
-Diff-NekRS integrates learned corrections with a spectral-element flow solver through differentiable, multi-timestep solver-in-the-loop training. This work connects hybrid-model development with distributed computing on Aurora. The journal manuscript, *Diff-NekRS: Differentiable hybrid modeling for spectral-element simulations* [J1](/publications/#in-preparation-2), is submitted. A [preprint is available on arXiv](https://arxiv.org/abs/2609.23208).
+Diff-NekRS integrates learned corrections with a spectral-element flow solver through differentiable, multi-timestep solver-in-the-loop training [C1](/publications/#conference-1). The journal manuscript [J1](/publications/#in-preparation-2) describes the exact discrete adjoint and how the solver scales on Aurora.
 
 <figure class="research-figure" id="diff-nekrs-workflow">
   <a href="/files/diff-nekrs-workflow.pdf" aria-label="Open the Diff-NekRS workflow as a full-resolution PDF"><img src="/images/diff-nekrs-workflow.png" width="2400" height="1018" loading="lazy" alt="Diff-NekRS workflow: high-order simulation data are projected to low order; neural corrections are trained through a multi-timestep solver rollout and backpropagation, followed by model validation and hybrid CFD–ML inference."></a>
   <figcaption>Diff-NekRS workflow: differentiable hybrid solver-in-the-loop training over multiple timesteps, followed by model validation and hybrid CFD–ML inference.</figcaption>
 </figure>
 
-For finite-element simulations, I study differentiable weak-form corrections and structure-preserving neural variational correction operators. This direction incorporates learned corrections into the variational formulation to accelerate simulations while retaining their numerical structure. The journal manuscript [M3](/publications/#in-preparation-3), in final preparation, extends the ASME FEDSM 2026 work [C3](/publications/#conference-3).
+For finite-element simulations, I study differentiable weak-form corrections and structure-preserving neural variational correction operators. This direction incorporates learned corrections into the variational formulation to accelerate simulations while retaining their numerical structure. The journal manuscript [M3](/publications/#in-preparation-3), in final preparation, extends the ASME FEDSM 2026 work [C4](/publications/#conference-4).
 
-I also investigate agent-orchestrated multi-fidelity workflows for stable hybrid physics–machine-learning simulations. This direction coordinates numerical simulations and learned models across levels of fidelity. The AIAA SciTech 2027 contribution [C1](/publications/#conference-1) is forthcoming, and the related journal manuscript [M2](/publications/#in-preparation-1) is in preparation.
+I also investigate agent-orchestrated multi-fidelity workflows for stable hybrid physics–machine-learning simulations. This direction coordinates numerical simulations and learned models across levels of fidelity. The AIAA SciTech 2027 paper [C2](/publications/#conference-2) applies this approach to periodic wake flows. The related journal manuscript [M2](/publications/#in-preparation-1) is in preparation.
 
 One application of these methods is transient conjugate heat transfer, where a fluid and a solid exchange heat over time. I describe this work in a manuscript in preparation, [M1](/publications/#transient-conjugate-heat-transfer).
 
 Within this broader hybrid physics–ML research program, physics-informed B-spline reconstruction (PI-BSR) combines flow data and physical information to reconstruct continuous flow fields. This work is useful for coarse-grid hybrid physics–ML simulation.
 
-### Representative publications and conference contributions
+### Manuscripts in preparation
 
-[J2](/publications/#pibsr-2026) · **Jung, J.**, Lenz, D., Constantinescu, E., and Peterka, T. (2027). *A physics-informed B-spline reconstruction of flow data.* Computer Methods in Applied Mechanics and Engineering, 463 (Part B), 119436. [Published article](https://doi.org/10.1016/j.cma.2026.119436).
+- [M1](/publications/#transient-conjugate-heat-transfer) · *Differentiable hybrid physics–machine learning modeling of transient conjugate heat transfer.* In preparation.
+- [M2](/publications/#in-preparation-1) · *Agent-orchestrated multi-fidelity workflow for stable hybrid physics–machine learning simulations.* In preparation. [Related preprint](https://arxiv.org/abs/2612.00642).
+- [M3](/publications/#in-preparation-3) · *Structure-preserving neural variational correction operators for hybrid finite-element machine-learning simulations.* In final preparation. [Related preprint](https://arxiv.org/abs/2601.20019).
 
-[J1](/publications/#in-preparation-2) · **Jung, J.**, Balin, R., Lusch, B., and Constantinescu, E. *Diff-NekRS: Differentiable hybrid modeling for spectral-element simulations.* Submitted. [Preprint](https://arxiv.org/abs/2609.23208).
+### Journal papers and conference contributions
 
-[C2](/publications/#conference-2) · **Jung, J.**, Constantinescu, E., Balin, R., and Lusch, B. (2026). *A hybrid physics–machine-learning framework for enhancing coarse-grid spectral element simulations for large-scale computing.* AIAA Aviation Forum, AIAA 2026-4474. [Paper](https://doi.org/10.2514/6.2026-4474)
+[J1](/publications/#in-preparation-2) · **Jung, J.**, Balin, R., Lusch, B., and Constantinescu, E. *Diff-NekRS: Scalable differentiable hybrid spectral-element–neural solvers with an exact discrete adjoint.* Submitted. [Related preprint](https://arxiv.org/abs/2609.23208).
 
-[C3](/publications/#conference-3) · **Jung, J.**, and Constantinescu, E. (2026). *Learning differentiable weak-form corrections to accelerate finite element simulations.* ASME FEDSM 2026. [Paper (PDF)](https://arxiv.org/pdf/2601.20019).
+[J2](/publications/#pibsr-2026) · **Jung, J.**, Lenz, D., Constantinescu, E., and Peterka, T. (2027). *A physics-informed B-spline reconstruction of flow data.* Computer Methods in Applied Mechanics and Engineering, 463 (Part B), 119436. [Published article](https://www.sciencedirect.com/science/article/pii/S0045782526007097?via%3Dihub).
 
-[C1](/publications/#conference-1) · **Jung, J.**, Balin, R., and Constantinescu, E. (2027). *Agent-orchestrated multi-fidelity workflow for stable hybrid physics–machine learning simulations.* AIAA SciTech Forum. **Forthcoming.**
+[C1](/publications/#conference-1) · **Jung, J.**, Balin, R., Lusch, B., and Constantinescu, E. (2027). *Diff-NekRS: A scalable differentiable framework for multi-timestep solver-in-the-loop training.* Submitted. [Preprint](https://arxiv.org/abs/2609.23208).
+
+[C2](/publications/#conference-2) · **Jung, J.**, Balin, R., and Constantinescu, E. (2027). *Agentic Orchestration of Hybrid Physics-Machine Learning Solvers for Periodic Wake Flows.* AIAA SciTech Forum. [Preprint](https://arxiv.org/abs/2612.00642).
+
+[C3](/publications/#conference-3) · **Jung, J.**, Constantinescu, E., Balin, R., and Lusch, B. (2026). *A hybrid physics–machine-learning framework for enhancing coarse-grid spectral element simulations for large-scale computing.* AIAA Aviation Forum, AIAA 2026-4474. Nominated for the best paper award. [Paper](https://doi.org/10.2514/6.2026-4474).
+
+[C4](/publications/#conference-4) · **Jung, J.**, and Constantinescu, E. (2026). *Learning differentiable weak-form corrections to accelerate finite element simulations.* ASME FEDSM 2026. [Paper (PDF)](https://arxiv.org/pdf/2601.20019).
 
 </section>
 
@@ -59,7 +67,7 @@ My doctoral research uses the input–output dynamics of fluid flows to connect 
 
 My work on a laminar airfoil wake develops resolvent-based estimation and feedback control using surface sensors and actuators. It examines how a model of the flow dynamics can support the suppression of wake fluctuations and the modification of aerodynamic performance.
 
-[J4](/publications/#laminar-airfoil-wake-2025) · **Jung, J.**, Bhagwat, R., and Towne, A. (2025). *Resolvent-based estimation and control of a laminar airfoil wake.* Journal of Fluid Mechanics, 1016, A41. [Paper](https://doi.org/10.1017/jfm.2025.10423)
+[J4](/publications/#laminar-airfoil-wake-2025) · **Jung, J.**, Bhagwat, R., and Towne, A. (2025). *Resolvent-based estimation and control of a laminar airfoil wake.* Journal of Fluid Mechanics, 1016, A41. Nominated for the JFM Emerging Scholar Best Paper Prize. [Published article](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/resolventbased-estimation-and-control-of-a-laminar-airfoil-wake/35280AB0E35213088248787DDA5D58BC).
 
 <figure class="research-figure control-comparison">
   <iframe src="https://www.youtube-nocookie.com/embed/1M5e0QN-EZA?autoplay=1&amp;mute=1&amp;playsinline=1&amp;rel=0" width="1920" height="840" title="Resolvent-based estimation and control of a laminar airfoil wake — Jung et al., JFM (2025)" aria-describedby="airfoil-control-caption" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -72,7 +80,7 @@ My work on a laminar airfoil wake develops resolvent-based estimation and feedba
 
 My work on turbulent-wake estimation combines flow measurements with resolvent-based models to estimate unmeasured flow fluctuations. This study extends the estimation methodology to a turbulent aerodynamic flow.
 
-[J3](/publications/#turbulent-wake-2026) · **Jung, J.**, and Towne, A. (2026). *Resolvent-based estimation of a turbulent wake.* Journal of Fluid Mechanics, 1033, A22. [Paper](https://doi.org/10.1017/jfm.2026.11444)
+[J3](/publications/#turbulent-wake-2026) · **Jung, J.**, and Towne, A. (2026). *Resolvent-based estimation of a turbulent wake.* Journal of Fluid Mechanics, 1033, A22. [Published article](https://doi.org/10.1017/jfm.2026.11444).
 
 <figure class="research-figure turbulent-wake-3d">
   <iframe src="https://www.youtube-nocookie.com/embed/XYpTzq4BICA?autoplay=1&amp;mute=1&amp;playsinline=1&amp;rel=0" width="1920" height="660" title="Turbulent airfoil flow at Re = 23,000 — Jung and Towne, JFM (2026)" aria-describedby="turbulent-wake-3d-caption" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -92,8 +100,16 @@ My work on turbulent-wake estimation combines flow measurements with resolvent-b
 
 Collaborative methodological work develops optimal estimation and control through the Wiener–Hopf formalism and efficient harmonic resolvent analysis through time stepping.
 
-- [J6](/publications/#wiener-hopf-2022) · Martini, E., **Jung, J.**, Cavalieri, A. V. G., Jordan, P., and Towne, A. (2022). *Resolvent-based tools for optimal estimation and control via the Wiener–Hopf formalism.* Journal of Fluid Mechanics, 937, A19. [Paper](https://doi.org/10.1017/jfm.2022.102)
-- [J5](/publications/#harmonic-resolvent-2024) · Farghadan, A., **Jung, J.**, Bhagwat, R., and Towne, A. (2024). *Efficient harmonic resolvent analysis via time stepping.* Theoretical and Computational Fluid Dynamics, 38, 331–353. [Paper](https://doi.org/10.1007/s00162-024-00694-1)
+- [J5](/publications/#harmonic-resolvent-2024) · Farghadan, A., **Jung, J.**, Bhagwat, R., and Towne, A. (2024). *Efficient harmonic resolvent analysis via time stepping.* Theoretical and Computational Fluid Dynamics, 38, 331–353. [Published article](https://link.springer.com/article/10.1007/s00162-024-00694-1).
+- [J6](/publications/#wiener-hopf-2022) · Martini, E., **Jung, J.**, Cavalieri, A. V. G., Jordan, P., and Towne, A. (2022). *Resolvent-based tools for optimal estimation and control via the Wiener–Hopf formalism.* Journal of Fluid Mechanics, 937, A19. [Published article](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/resolventbased-tools-for-optimal-estimation-and-control-via-the-wienerhopf-formalism/D78165C27098FFB0FF6ADAB54276D5D6).
+
+### Related conference papers
+
+- [C5](/publications/#conference-5) · *Toward resolvent-based estimation and control of wavepackets in supersonic turbulent jets.* AIAA SciTech Forum (2026). [Paper](https://doi.org/10.2514/6.2026-1873).
+- [C6](/publications/#conference-6) · *Resolvent-based estimation of wavepackets in turbulent jets.* AIAA/CEAS (2024). [Paper](https://doi.org/10.2514/6.2024-3413).
+- [C7](/publications/#conference-7) · *Resolvent-based estimation and control of wakes and jets.* 13th International Symposium on Turbulence and Shear Flow Phenomena (2024). [Paper (PDF)](https://www.tsfp-conference.org/proceedings/2023/115.pdf).
+- [C8](/publications/#conference-8) · *Toward turbulent wake estimation using a resolvent-based approach.* AIAA SciTech Forum (2024). [Paper](https://doi.org/10.2514/6.2024-0057).
+- [C9](/publications/#conference-9) · *Resolvent-based estimation of laminar flow around an airfoil.* AIAA SciTech Forum (2023). [Paper (PDF)](https://atowne.com/wp-content/uploads/2024/01/6.2023-0077.pdf).
 
 </section>
 
