@@ -28,7 +28,7 @@ kramdown:
   input: GFM
   hard_wrap: false
 include: [_pages]
-exclude: [Junoh_Jung_preview_update.zip, README.md, AGENTS.md, LICENSE, Gemfile, Gemfile.lock, vendor, scripts, .bundle, .openai, dist, tmp, package.json, node_modules, assets/js/_main.js, assets/js/plugins, assets/js/vendor]
+exclude: [Junoh_Jung_preview_update.zip, README.md, AGENTS.md, LICENSE, Gemfile, Gemfile.lock, vendor, scripts, .bundle, .openai, dist, tmp, output, package.json, node_modules, assets/js/_main.js, assets/js/plugins, assets/js/vendor]
 destination: dist
 collections:
   publications:

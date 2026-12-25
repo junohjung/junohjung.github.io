@@ -18,7 +18,7 @@ I earned my Ph.D. in Mechanical Engineering from the University of Michigan in D
 
 <h2 id="why-fluid-mechanics">Why fluid mechanics?</h2>
 
-[Read the essay and explore my academic genealogy]({{ '/why-fluid-mechanics/' | relative_url }})
+[Read the essay and explore my academic genealogy]({{ '/why-fluid-mechanics/' | relative_url }}?v={{ site.time | date: '%s' }})
 
 </section>
 
