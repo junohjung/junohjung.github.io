@@ -33,7 +33,7 @@ In 2019, I came to the United States to pursue a Ph.D. in mechanical engineering
 
 At Argonne National Laboratory, I have expanded my research into scientific machine learning. On [Aurora](https://www.alcf.anl.gov/aurora), Argonne’s exascale supercomputer, I train neural networks to correct errors at each step of a flow simulation. Along the way, I have become just as curious about the computational methods themselves. I want to know how much machine learning can improve a physics-based simulation and how well those improvements carry over to other systems.
 
-More recently, as I began studying data center cooling, I found myself thinking about those few sensors on the airfoil. If the hottest spot on a chip lies between temperature sensors, how accurately can we estimate its temperature? Could we use that estimate to decide how much coolant to pump?
+More recently, I have become interested in extending these ideas to thermal systems. I find myself returning to a question that first fascinated me at Michigan. How much can we learn about a complex physical system from a limited number of measurements, and how can we use that knowledge to control it?
 
 I sometimes think back to those jets flying over Paju. From the sound alone, I was trying to picture how the air was moving. Years later, I am still fascinated by how much a few measurements can tell us about something we cannot see.
 
