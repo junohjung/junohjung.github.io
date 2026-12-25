@@ -9,19 +9,7 @@ excerpt: "Junoh Jung reflects on what drew him to fluid mechanics, the teachers 
 
 <p class="lead">My passion for fluid mechanics began at a riverside outpost in Paju, South Korea.</p>
 
-I still vividly remember the afternoon of November 23, 2010, when North Korea [shelled Yeonpyeong Island](https://en.wikipedia.org/wiki/2010_Yeonpyeongdo_bombardment). I was serving in the Republic of Korea Army’s [9th Infantry Division](https://en.wikipedia.org/wiki/9th_Infantry_Division_(South_Korea)). We spent about a month in the bunker at our outpost, fully armed and ready to respond if war broke out.
-
-The ear-piercing shrieks of low-flying fighter jets and the distant boom of mortar fire filled us with fear. Yet even then, I found myself wondering what produced those thunderous sounds. Why did the pitch and volume of a jet’s roar change so much as it passed overhead?
-
-<figure class="research-figure yeonpyeong-photo">
-  <a href="https://commons.wikimedia.org/wiki/File:2010.11.23_%EB%B6%81%ED%95%9C_%ED%95%B4%EC%95%88%ED%8F%AC_%EB%B0%9C%EC%82%AC%EB%A1%9C_%EB%B6%88%ED%83%80%EB%8A%94_%EC%97%B0%ED%8F%89%EB%8F%84_%287445571570%29.jpg">
-    <img src="{{ '/images/yeonpyeong-2010.webp' | relative_url }}" width="444" height="258" loading="lazy" alt="People look across the water as plumes of smoke rise over Yeonpyeong Island.">
-  </a>
-  <figcaption>
-    <em>Smoke over Yeonpyeong Island, November 23, 2010.</em><br>
-    <a href="https://www.flickr.com/photos/77969721@N08/7445571570/">Republic of Korea Armed Forces</a>, via <a href="https://commons.wikimedia.org/wiki/File:2010.11.23_%EB%B6%81%ED%95%9C_%ED%95%B4%EC%95%88%ED%8F%AC_%EB%B0%9C%EC%82%AC%EB%A1%9C_%EB%B6%88%ED%83%80%EB%8A%94_%EC%97%B0%ED%8F%89%EB%8F%84_%287445571570%29.jpg">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> · Thumbnail from <a href="https://en.wikipedia.org/wiki/2010_Yeonpyeongdo_bombardment">Wikipedia</a>.
-  </figcaption>
-</figure>
+In November 2010, I was serving in the Republic of Korea Army when North Korea [shelled Yeonpyeong Island](https://en.wikipedia.org/wiki/2010_Yeonpyeongdo_bombardment). In the weeks that followed, the roar of low-flying fighter jets often filled the air. The sound frightened me, yet it also made me curious. What could make the air around a moving aircraft produce such a powerful sound?
 
 While studying fluid mechanics at Hongik University, I rediscovered that curiosity. I was fascinated to learn that turbulence in a jet’s exhaust can generate sound, as can the fluctuating aerodynamic forces on a wing. I wanted to understand how the air moved to produce the sounds I remembered.
 

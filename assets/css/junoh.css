@@ -15,11 +15,6 @@
 
 .research-figure{display:block;margin:1.5rem 0;width:100%}.research-figure a{display:block}.research-figure img{display:block;width:100%;height:auto}.research-figure figcaption{font-size:.875rem;line-height:1.65;margin:.9rem 0 0;color:var(--muted)}.research-figure figcaption a{display:inline}
 
-.why-fluid-mechanics .yeonpyeong-photo > a {
-  max-width: 444px;
-  margin-inline: auto;
-}
-
 .why-fluid-mechanics .lead,
 .why-fluid-mechanics figcaption {
   text-wrap: balance;
