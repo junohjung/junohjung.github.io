@@ -10,7 +10,7 @@ excerpt: "Junoh Jung develops computational methods for fluid and thermal system
 
 I am a **Postdoctoral Appointee at Argonne National Laboratory**. My research combines fluid mechanics, scientific machine learning, and high-performance computing.
 
-At the University of Michigan, I studied how a few sensors on an airfoil can reveal the flow in its wake and guide [feedback control]({{ '/research-mgm/' | relative_url }}#flow-estimation-and-control). At Argonne, I develop [Diff-NekRS]({{ '/research-mgm/' | relative_url }}#hybrid-physics-ml), which uses machine learning to correct errors in coarse-grid flow simulations as they run.
+At the University of Michigan, I studied how a few sensors on an airfoil can reveal the flow in its wake and guide [feedback control]({{ '/research-mgm/' | relative_url }}#flow-estimation-and-control). At Argonne, I develop [computational methods]({{ '/research-mgm/' | relative_url }}#hybrid-physics-ml) that integrate machine learning into physics-based simulations to improve their accuracy and computational efficiency.
 
 I earned my Ph.D. in Mechanical Engineering from the University of Michigan in December 2024. At Argonne, I have led an LDRD project as sole principal investigator. My [CV]({{ '/cv/' | relative_url }}) includes my research support and [teaching experience]({{ '/teaching-talks/' | relative_url }}#teaching).
 
