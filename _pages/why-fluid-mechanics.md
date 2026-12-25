@@ -9,9 +9,9 @@ excerpt: "Junoh Jung reflects on what drew him to fluid mechanics, the teachers 
 
 <p class="lead">My passion for fluid mechanics began at a riverside outpost in Paju, South Korea.</p>
 
-From February 2010 to December 2011, I served in the Republic of Korea Army’s [9th Infantry Division](https://en.wikipedia.org/wiki/9th_Infantry_Division_(South_Korea)), known as the White Horse Division. I still vividly remember the afternoon of November 23, 2010, when North Korea [shelled Yeonpyeong Island](https://en.wikipedia.org/wiki/2010_Yeonpyeongdo_bombardment). I was then a private first class serving as an outpost operations specialist in Paju.
+I still vividly remember the afternoon of November 23, 2010, when North Korea [shelled Yeonpyeong Island](https://en.wikipedia.org/wiki/2010_Yeonpyeongdo_bombardment). I was serving in the Republic of Korea Army’s [9th Infantry Division](https://en.wikipedia.org/wiki/9th_Infantry_Division_(South_Korea)). We spent about a month in the bunker at our outpost, fully armed and ready to respond if war broke out.
 
-On orders from higher headquarters, we spent about a month in the bunker at our outpost. We remained fully armed and in full combat gear, ready to respond at a moment’s notice if war broke out. The ear-piercing shrieks of low-flying fighter jets and the distant boom of mortar fire filled us with fear. Yet even then, I found myself wondering what produced those thunderous sounds. Why did the pitch and volume of a jet’s roar change so much as it passed overhead?
+The ear-piercing shrieks of low-flying fighter jets and the distant boom of mortar fire filled us with fear. Yet even then, I found myself wondering what produced those thunderous sounds. Why did the pitch and volume of a jet’s roar change so much as it passed overhead?
 
 <figure class="research-figure yeonpyeong-photo">
   <a href="https://commons.wikimedia.org/wiki/File:2010.11.23_%EB%B6%81%ED%95%9C_%ED%95%B4%EC%95%88%ED%8F%AC_%EB%B0%9C%EC%82%AC%EB%A1%9C_%EB%B6%88%ED%83%80%EB%8A%94_%EC%97%B0%ED%8F%89%EB%8F%84_%287445571570%29.jpg">
@@ -31,27 +31,27 @@ In 2014, I began my master’s studies in <span lang="de">Luft- und Raumfahrttec
 
 In 2019, I came to the United States to pursue a Ph.D. in mechanical engineering at the University of Michigan. Working with [Professor Aaron Towne](https://atowne.com/people/), I learned to combine theory and computation to estimate and control aerodynamic flows. I was particularly intrigued by how much a few sensors on the surface of an airfoil could tell us about the [turbulent wake](https://doi.org/10.1017/jfm.2026.11444) behind it.
 
-At Argonne National Laboratory, I have expanded my research into scientific machine learning. On [Aurora](https://www.alcf.anl.gov/aurora), Argonne’s exascale supercomputer, I train neural networks to correct errors in flow simulations as they run.
+At Argonne National Laboratory, I have expanded my research into scientific machine learning. On [Aurora](https://www.alcf.anl.gov/aurora), Argonne’s exascale supercomputer, I train neural networks to correct errors at each step of a flow simulation. Along the way, I have become just as curious about the computational methods themselves. I want to know how much machine learning can improve a physics-based simulation and how well those improvements carry over to other systems.
 
-<h2 id="academic-genealogy">My academic genealogy</h2>
+More recently, as I began studying data center cooling, I found myself thinking about those few sensors on the airfoil. If the hottest spot on a chip lies between temperature sensors, how accurately can we estimate its temperature? Could we use that estimate to decide how much coolant to pump?
 
-When I traced the academic lineages of my two advisors, [Aaron Towne](https://atowne.com/people/) at Michigan and [Wolfgang Schröder](https://www3.aia.rwth-aachen.de/en/der-lehrstuhl/emeriti/wolfgang-schroeder/) at RWTH Aachen, I found that they converge at Felix Klein. From there, one branch leads back to the mathematician Carl Friedrich Gauss. Another connects me to Leonhard Euler and the Bernoulli family, whose work helped lay the foundations of fluid mechanics.
+I sometimes think back to those jets flying over Paju. From the sound alone, I was trying to picture how the air was moving. Years later, I am still fascinated by how much a few measurements can tell us about something we cannot see.
 
-<figure class="research-figure">
-  <a href="{{ '/images/fluid-mechanics-genealogy-v4.svg' | relative_url }}">
-    <img src="{{ '/images/fluid-mechanics-genealogy-v4.svg' | relative_url }}" width="1752" height="2728" loading="lazy" alt="Follow the arrows from Junoh Jung through Michigan and Aachen to Felix Klein, then to Gauss, Euler and the Bernoulli family. The right panel lists the directors of the Institute of Aerodynamics at RWTH Aachen.">
-  </a>
-  <figcaption><a href="{{ '/images/fluid-mechanics-genealogy-v4.svg' | relative_url }}">View full-size genealogy (SVG)</a></figcaption>
-</figure>
+Fluid mechanics remains at the heart of my research. As I explore new questions in fluid and thermal systems, I hope to share that curiosity with my students and use what we learn together to improve people’s lives.
 
-The arrows point to each scholar’s academic advisors and mentors. The right panel lists the [directors of the AIA](https://www3.aia.rwth-aachen.de/en/der-lehrstuhl/emeriti/) in chronological order.
+<details id="academic-genealogy" markdown="0" style="margin: 2rem 0; border-block: 1px solid var(--line, #dbe4e9);">
+  <summary style="display: list-item; cursor: pointer; padding: 0.85rem 0; color: var(--accent, #126c89); font-weight: 600;">My academic genealogy</summary>
+  <p>When I traced the academic lineages of my two advisors, <a href="https://atowne.com/people/">Aaron Towne</a> at Michigan and <a href="https://www3.aia.rwth-aachen.de/en/der-lehrstuhl/emeriti/wolfgang-schroeder/">Wolfgang Schröder</a> at RWTH Aachen, I found that they converge at Felix Klein. From there, one branch leads back to the mathematician Carl Friedrich Gauss. Another connects me to Leonhard Euler and the Bernoulli family, whose work helped lay the foundations of fluid mechanics.</p>
+  <figure class="research-figure">
+    <a href="{{ '/images/fluid-mechanics-genealogy-v4.svg' | relative_url }}">
+      <img src="{{ '/images/fluid-mechanics-genealogy-v4.svg' | relative_url }}" width="1752" height="2728" loading="lazy" alt="Follow the arrows from Junoh Jung through Michigan and Aachen to Felix Klein, then to Gauss, Euler and the Bernoulli family. The right panel lists the directors of the Institute of Aerodynamics at RWTH Aachen.">
+    </a>
+    <figcaption><a href="{{ '/images/fluid-mechanics-genealogy-v4.svg' | relative_url }}">View full-size genealogy (SVG)</a></figcaption>
+  </figure>
+  <p>The arrows point to each scholar’s academic advisors and mentors. The right panel lists the <a href="https://www3.aia.rwth-aachen.de/en/der-lehrstuhl/emeriti/">directors of the AIA</a> in chronological order.</p>
+  <p class="project-links"><a href="{{ '/files/Why-Fluid-Mechanics-v4.pdf' | relative_url }}">Original essay and genealogy (PDF)</a></p>
+</details>
 
-Tracing my academic roots has made me think about what I have learned from my teachers and what I hope to pass on to the people I advise.
-
-My curiosity began with the sound of a fighter jet. Over the years, it has grown into a broader interest in how we model, simulate, predict, and control physical systems. At Argonne, I have become just as curious about the computational methods themselves. How much can machine learning improve a physics-based simulation? When can we trust its predictions? Will a method developed for one physical system work for another?
-
-Fluid mechanics remains at the heart of my research. My goal is to extend these computational methods to a broad range of fluid and thermal systems. I hope we can explore these questions together and use what we learn to improve people’s lives.
-
-<p class="project-links"><a href="{{ '/files/Why-Fluid-Mechanics-v4.pdf' | relative_url }}">Read the essay and genealogy (PDF)</a> <a href="{{ '/' | relative_url }}">Back to About</a></p>
+<p class="project-links"><a href="{{ '/' | relative_url }}">Back to About</a></p>
 
 </div>
